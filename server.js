@@ -9,7 +9,7 @@ const fetch = require("node-fetch");
 dotenv.config({ path: "./.env" });
 
 const app = express();
-const port = 3000;
+const port = process.env.PORT || 3000;
 
 // Configuration CORS plus permissive
 const corsOptions = {
