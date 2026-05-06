@@ -1,0 +1,420 @@
+const express = require("express");
+const dotenv = require("dotenv");
+const axios = require("axios");
+const cors = require("cors");
+const fs = require("fs");
+const path = require("path");
+
+dotenv.config({ path: "./.env" });
+
+const app = express();
+const port = 3000;
+
+app.use(cors());
+app.use(express.json());
+app.use(express.static("public"));
+
+// ===================================
+// CHEMINS & CONSTANTES
+// ===================================
+const DEFAULT_THUMBNAIL = "https://via.placeholder.com/480x360.png?text=Thumbnail+Not+Available";
+const SOCIALBLADE_PATH = path.join(
+  __dirname,
+  "..",
+  "maintenance",
+  "youtube_channels_FULL_DB.json"
+);
+const STATIC_DATA_DIR = path.join(__dirname, "data");
+
+const socialbladeCache = { mtimeMs: 0, data: null };
+const channelThumbnailCache = new Map();
+
+// Mappage des catégories SocialBlade -> catégories front
+const categoryMapping = {
+  gaming: "gaming",
+  jeux: "gaming",
+  "video games": "gaming",
+  music: "music",
+  musique: "music",
+  "music movies": "music",
+  "film & animation": "top24h",
+  animation: "top24h",
+  entertainment: "top24h",
+  comedie: "top24h",
+  comedy: "top24h",
+  people: "top24h",
+  news: "top24h",
+  vlog: "fr-yt",
+  "v-log": "fr-yt",
+  blogs: "fr-yt",
+  education: "fr-yt",
+  tech: "tech",
+  technologie: "tech",
+  technology: "tech",
+  "science & technology": "tech",
+  science: "tech",
+  cars: "cars",
+  automobile: "cars",
+  autos: "cars",
+  mecanique: "cars",
+  auto: "cars",
+  food: "food",
+  cuisine: "food",
+  cooking: "food",
+};
+
+// Mappage des noms de pays vers codes ISO
+const countryMapping = {
+  France: "FR",
+  "france ": "FR",
+  "états-unis": "US",
+  "etats-unis": "US",
+  "united states": "US",
+  usa: "US",
+  Canada: "CA",
+  "canada ": "CA",
+  Espagne: "ES",
+  Spain: "ES",
+  Allemagne: "DE",
+  Germany: "DE",
+  Bresil: "BR",
+  Brésil: "BR",
+  Brazil: "BR",
+  Japon: "JP",
+  Japan: "JP",
+  Italie: "IT",
+  Italy: "IT",
+  Mexique: "MX",
+  Mexico: "MX",
+  "Royaume-Uni": "GB",
+  "royaume-uni": "GB",
+  "united kingdom": "GB",
+  UK: "GB",
+  Inde: "IN",
+  India: "IN",
+  Indonesie: "ID",
+  Indonesia: "ID",
+  "Coree du Sud": "KR",
+  "corée du sud": "KR",
+  "south korea": "KR",
+};
+
+const supportedCountryCodes = new Set(
+  Object.values(countryMapping).map((code) => code.toUpperCase())
+);
+
+// ===================================
+// ROUTES API
+// ===================================
+
+app.get("/api/tops/:region/:category", async (req, res) => {
+  const regionParam = req.params.region || "";
+  const categoryParam = req.params.category || "";
+  const region = regionParam.toUpperCase();
+  const category = categoryParam.toLowerCase();
+
+  console.log(`📥 Requête API: ${region}/${category}`);
+
+  if (!region || !category) {
+    return res.status(400).json({
+      message: "Veuillez préciser une région et une catégorie.",
+    });
+  }
+
+  try {
+    const response = await buildSocialbladeResponse(region, category);
+
+    if (!response) {
+      const staticData = readStaticJson(region, category);
+      if (staticData) {
+        console.log(
+          `✅ Données statiques: ${staticData.videos?.length || 0} entrées`
+        );
+        return res.json(staticData);
+      }
+
+      return res.status(404).json({
+        message:
+          "Aucune donnée trouvée dans le fichier de scrapping ou les données statiques pour cette combinaison pays/catégorie.",
+      });
+    }
+
+    console.log(
+      `✅ Scrapping: ${response.videos.length} chaînes retournées (${region}/${category})`
+    );
+    return res.json(response);
+  } catch (error) {
+    console.error("❌ Erreur SocialBlade:", error.message);
+    return res.status(500).json({
+      message:
+        "Erreur interne lors de la récupération des données depuis le fichier de scrapping.",
+    });
+  }
+});
+
+app.get("/api/videos/:channelId", async (req, res) => {
+  const { channelId } = req.params;
+  const apiKey = process.env.YOUTUBE_API_KEY;
+
+  if (!channelId || !apiKey) {
+    return res
+      .status(400)
+      .json({ message: "ID de chaîne YouTube ou clé API manquante." });
+  }
+
+  const YOUTUBE_API_URL = "https://www.googleapis.com/youtube/v3/search";
+
+  try {
+    const response = await axios.get(YOUTUBE_API_URL, {
+      params: {
+        key: apiKey,
+        channelId: channelId,
+        part: "snippet",
+        order: "date",
+        maxResults: 5,
+        type: "video",
+      },
+    });
+
+    const videos = response.data.items.map((item) => ({
+      title: item.snippet.title,
+      thumbnail: item.snippet.thumbnails.high.url,
+      videoId: item.id.videoId,
+      publishedAt: item.snippet.publishedAt,
+    }));
+
+    res.json({ videos });
+  } catch (error) {
+    console.error(
+      "Erreur lors de l'appel à l'API YouTube:",
+      error.response ? error.response.data : error.message
+    );
+    res.status(error.response?.status || 500).json({
+      message:
+        "Impossible de récupérer les vidéos. Quota API atteint ou chaîne introuvable.",
+      details: error.response?.data,
+    });
+  }
+});
+
+// ===================================
+// DÉMARRAGE DU SERVEUR
+// ===================================
+app.listen(port, () => {
+  console.log(`🚀 Serveur Ghostube sur http://localhost:${port}`);
+  console.log(`📄 Fichier scrapping SocialBlade: ${SOCIALBLADE_PATH}`);
+});
+
+// ===================================
+// FONCTIONS UTILITAIRES
+// ===================================
+function mapCategoryFromSocialblade(name = "") {
+  const normalized = name.toLowerCase().trim();
+  return categoryMapping[normalized] || normalized;
+}
+
+function mapCountryFromSocialblade(name = "") {
+  const normalized = name.toLowerCase().trim();
+  const entry =
+    Object.entries(countryMapping).find(
+      ([key]) => key.toLowerCase().trim() === normalized
+    ) || [];
+  if (entry[1]) {
+    return entry[1];
+  }
+
+  const upper = name.toUpperCase().trim();
+  if (supportedCountryCodes.has(upper)) {
+    return upper;
+  }
+
+  return null;
+}
+
+async function readStaticJson(region, category) {
+  const filePath = path.join(STATIC_DATA_DIR, `${region}-${category}.json`);
+  
+  try {
+    if (fs.existsSync(filePath)) {
+      const data = JSON.parse(fs.readFileSync(filePath, 'utf8'));
+      
+      // Mettre à jour les miniatures pour utiliser l'ID de la chaîne
+      if (data.videos && Array.isArray(data.videos)) {
+        // Utiliser Promise.all pour traiter toutes les miniatures en parallèle
+        await Promise.all(data.videos.map(async (video) => {
+          if (video.youtube_channel_id && !video.thumbnail) {
+            try {
+              // Essayer d'obtenir la miniature via l'API YouTube
+              const thumbnail = await getYoutubeChannelThumbnail(video.youtube_channel_id);
+              if (thumbnail) {
+                video.thumbnail = thumbnail;
+              } else {
+                // Si l'API échoue, utiliser une image par défaut
+                video.thumbnail = DEFAULT_THUMBNAIL;
+                console.log(`⚠️ Utilisation de l'image par défaut pour ${video.youtube_channel_id}`);
+              }
+            } catch (error) {
+              console.error(`❌ Erreur lors de la récupération de la miniature pour ${video.youtube_channel_id}:`, error.message);
+              video.thumbnail = DEFAULT_THUMBNAIL;
+            }
+          }
+        }));
+      }
+      
+      return data;
+    }
+  } catch (error) {
+    console.error(`❌ Erreur lors de la lecture du fichier statique ${filePath}:`, error.message);
+  }
+  
+  return null;
+}
+
+function getSocialbladeData() {
+  try {
+    if (!fs.existsSync(SOCIALBLADE_PATH)) {
+      return null;
+    }
+
+    const stats = fs.statSync(SOCIALBLADE_PATH);
+
+    if (stats.mtimeMs === socialbladeCache.mtimeMs && socialbladeCache.data) {
+      return socialbladeCache.data;
+    }
+
+    const raw = fs.readFileSync(SOCIALBLADE_PATH, "utf8");
+    const parsed = JSON.parse(raw);
+    socialbladeCache.mtimeMs = stats.mtimeMs;
+    socialbladeCache.data = parsed;
+    return parsed;
+  } catch (error) {
+    console.error("❌ Impossible de charger SocialBlade:", error.message);
+    socialbladeCache.data = null;
+    return null;
+  }
+}
+
+async function buildSocialbladeResponse(region, category) {
+  const socialbladeData = getSocialbladeData();
+  if (!socialbladeData) {
+    return null;
+  }
+
+  const knownChannels = socialbladeData.known_channels || {};
+  const filtered = [];
+
+  for (const channel of Object.values(knownChannels)) {
+    const mappedCountry = mapCountryFromSocialblade(channel.country);
+    const mappedCategory = mapCategoryFromSocialblade(channel.category);
+
+    if (mappedCountry !== region) continue;
+    if (mappedCategory !== category) continue;
+
+    filtered.push(channel);
+  }
+
+  if (!filtered.length) {
+    return null;
+  }
+
+  filtered.sort((a, b) => (a.rank || 999) - (b.rank || 999));
+  const topChannels = filtered.slice(0, 50);
+
+  const formatted = await Promise.all(
+    topChannels.map(async (channel, index) => {
+    const youtubeId = channel.youtube_channel_id;
+      let thumbnail = channel.thumbnail;
+  
+  if (!thumbnail) {
+    console.log(` Tentative de récupération de la miniature pour ${youtubeId}`);
+    try {
+      thumbnail = await getYoutubeChannelThumbnail(youtubeId);
+      if (!thumbnail) {
+        console.log(`  Aucune miniature trouvée pour ${youtubeId}, utilisation de l'image par défaut`);
+        thumbnail = DEFAULT_THUMBNAIL;
+      }
+    } catch (error) {
+      console.error(` Erreur lors de la récupération de la miniature pour ${youtubeId}:`, error.message);
+      thumbnail = DEFAULT_THUMBNAIL;
+    }
+  }
+
+      return {
+        rank: channel.rank || index + 1,
+        title: channel.name || "Chaîne sans nom",
+        channel: channel.name || "Chaîne sans nom",
+        thumbnail: thumbnail || DEFAULT_THUMBNAIL,
+        videoId: null,
+        youtube_channel_id: youtubeId,
+        subscribers: channel.subscribers || "N/A",
+        views: channel.views || "N/A",
+        videos: channel.videos || "N/A",
+      };
+    })
+  );
+
+  return {
+    country: region,
+    category,
+    total: formatted.length,
+    last_updated: socialbladeData.last_updated || new Date().toISOString(),
+    videos: formatted,
+  };
+}
+
+async function getYoutubeChannelThumbnail(channelId) {
+  if (!channelId) {
+    return null;
+  }
+
+  if (channelThumbnailCache.has(channelId)) {
+    return channelThumbnailCache.get(channelId);
+  }
+
+  const apiKey = process.env.YOUTUBE_API_KEY;
+  if (!apiKey) {
+    return null;
+  }
+
+  try {
+    const response = await axios.get(
+      "https://www.googleapis.com/youtube/v3/channels",
+      {
+        params: {
+          part: "snippet",
+          id: channelId,
+          key: apiKey,
+        },
+      }
+    );
+
+    const snippet = response.data.items?.[0]?.snippet;
+    if (!snippet) {
+      console.log(`Aucune donnée de snippet pour la chaîne ${channelId}`);
+      return null;
+    }
+
+    // Essayer d'abord avec l'image haute résolution, puis moyenne, puis basse
+    const thumbnail = 
+      snippet.thumbnails?.high?.url || 
+      snippet.thumbnails?.medium?.url || 
+      snippet.thumbnails?.default?.url || 
+      null;
+
+    // S'assurer que l'URL est complète
+    if (thumbnail && !thumbnail.startsWith('http')) {
+      return `https:${thumbnail}`;
+    }
+
+    channelThumbnailCache.set(channelId, thumbnail);
+    return thumbnail;
+  } catch (error) {
+    console.error(
+      `❌ Impossible de récupérer la miniature pour ${channelId}:`,
+      error.response?.data?.error?.message || error.message
+    );
+    channelThumbnailCache.set(channelId, null);
+    return null;
+  }
+}
+

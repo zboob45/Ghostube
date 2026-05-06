@@ -1,0 +1,41 @@
+✅ Clé API chargée: AIzaSyB9mJZU-lybQHnD...
+2026-02-11 02:38:12,128 - INFO - 🚀 DÉMARRAGE DU SCRAPING COMPLET
+2026-02-11 02:38:12,128 - INFO - 📅 Wednesday 11 February 2026 02:38
+2026-02-11 02:38:12,129 - INFO - 🌍 Pays à scraper: FR, US, DE, GB, MX, BR, JP, IN, ID, KR
+2026-02-11 02:38:12,129 - INFO - 📹 Vidéos/chaîne: 50
+2026-02-11 02:38:12,129 - INFO - 👥 Chaînes/pays: 100
+2026-02-11 02:38:12,217 - INFO - ✅ SocialBlade chargé: 3497 chaînes
+2026-02-11 02:38:12,219 - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-02-11 02:38:12,230 - INFO - ✅ API YouTube initialisée
+2026-02-11 02:38:12,230 - INFO - 
+============================================================
+2026-02-11 02:38:12,231 - INFO - 🌍 DÉBUT SCRAPING COMPLET: FR
+2026-02-11 02:38:12,231 - INFO - ============================================================
+2026-02-11 02:38:12,231 - ERROR - ❌ Erreur scraping FR: unsupported operand type(s) for /: 'str' and 'int'
+2026-02-11 02:38:12,231 - INFO - 
+============================================================
+2026-02-11 02:38:12,231 - INFO - 🌍 DÉBUT SCRAPING COMPLET: US
+2026-02-11 02:38:12,231 - INFO - ============================================================
+2026-02-11 02:38:12,243 - INFO - 📊 US: 0 chaînes sélectionnées
+2026-02-11 02:38:12,243 - WARNING - ⚠️ Aucune chaîne trouvée pour US
+2026-02-11 02:38:12,243 - WARNING - ⚠️ Aucune donnée pour US
+2026-02-11 02:38:12,243 - INFO - ⏱️  Temps US: 0.0s
+2026-02-11 02:38:12,243 - INFO - ⏸️  Pause de 30s avant prochain pays...
+2026-02-11 02:38:42,243 - INFO - 
+============================================================
+2026-02-11 02:38:42,244 - INFO - 🌍 DÉBUT SCRAPING COMPLET: DE
+2026-02-11 02:38:42,244 - INFO - ============================================================
+2026-02-11 02:38:42,257 - INFO - 📊 DE: 0 chaînes sélectionnées
+2026-02-11 02:38:42,257 - WARNING - ⚠️ Aucune chaîne trouvée pour DE
+2026-02-11 02:38:42,257 - WARNING - ⚠️ Aucune donnée pour DE
+2026-02-11 02:38:42,257 - INFO - ⏱️  Temps DE: 0.0s
+2026-02-11 02:38:42,257 - INFO - ⏸️  Pause de 30s avant prochain pays...
+2026-02-11 02:39:12,257 - INFO - 
+============================================================
+2026-02-11 02:39:12,258 - INFO - 🌍 DÉBUT SCRAPING COMPLET: GB
+2026-02-11 02:39:12,258 - INFO - ============================================================
+2026-02-11 02:39:12,270 - INFO - 📊 GB: 0 chaînes sélectionnées
+2026-02-11 02:39:12,270 - WARNING - ⚠️ Aucune chaîne trouvée pour GB
+2026-02-11 02:39:12,270 - WARNING - ⚠️ Aucune donnée pour GB
+2026-02-11 02:39:12,270 - INFO - ⏱️  Temps GB: 0.0s
+2026-02-11 02:39:12,270 - INFO - ⏸️  Pause de 30s avant prochain pays...

@@ -1,0 +1,23 @@
+✅ Clé API chargée: AIzaSyB9mJZU-lybQHnD...
+2026-02-11 02:39:19,423 - INFO - 🚀 DÉMARRAGE DU SCRAPING COMPLET
+2026-02-11 02:39:19,423 - INFO - 📅 Wednesday 11 February 2026 02:39
+2026-02-11 02:39:19,423 - INFO - 🌍 Pays à scraper: FR, US, DE, GB, MX, BR, JP, IN, ID, KR
+2026-02-11 02:39:19,423 - INFO - 📹 Vidéos/chaîne: 50
+2026-02-11 02:39:19,423 - INFO - 👥 Chaînes/pays: 100
+2026-02-11 02:39:19,497 - INFO - ✅ SocialBlade chargé: 3497 chaînes
+2026-02-11 02:39:19,499 - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-02-11 02:39:19,508 - INFO - ✅ API YouTube initialisée
+2026-02-11 02:39:19,508 - INFO - 
+============================================================
+2026-02-11 02:39:19,509 - INFO - 🌍 DÉBUT SCRAPING COMPLET: FR
+2026-02-11 02:39:19,509 - INFO - ============================================================
+2026-02-11 02:39:19,509 - ERROR - ❌ Erreur scraping FR: unsupported operand type(s) for /: 'str' and 'int'
+2026-02-11 02:39:19,509 - INFO - 
+============================================================
+2026-02-11 02:39:19,509 - INFO - 🌍 DÉBUT SCRAPING COMPLET: US
+2026-02-11 02:39:19,509 - INFO - ============================================================
+2026-02-11 02:39:19,520 - INFO - 📊 US: 0 chaînes sélectionnées
+2026-02-11 02:39:19,521 - WARNING - ⚠️ Aucune chaîne trouvée pour US
+2026-02-11 02:39:19,521 - WARNING - ⚠️ Aucune donnée pour US
+2026-02-11 02:39:19,521 - INFO - ⏱️  Temps US: 0.0s
+2026-02-11 02:39:19,521 - INFO - ⏸️  Pause de 30s avant prochain pays...

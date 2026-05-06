@@ -1,0 +1,315 @@
+2026-02-11 00:46:36,653 - ERROR - ❌ YOUTUBE_API_KEY non défini dans .env
+2026-02-11 00:46:36,653 - ERROR - 💡 Ajoute: echo 'YOUTUBE_API_KEY=ta_cle' >> .env
+2026-02-11 00:55:59,012 - ERROR - ❌ YOUTUBE_API_KEY non défini dans .env
+2026-02-11 00:55:59,012 - ERROR - 💡 Ajoute: echo 'YOUTUBE_API_KEY=ta_cle' >> .env
+2026-02-11 00:56:14,356 - ERROR - ❌ YOUTUBE_API_KEY non défini dans .env
+2026-02-11 00:56:14,356 - ERROR - 💡 Ajoute: echo 'YOUTUBE_API_KEY=ta_cle' >> .env
+2026-02-11 02:38:12,128 - INFO - 🚀 DÉMARRAGE DU SCRAPING COMPLET
+2026-02-11 02:38:12,128 - INFO - 📅 Wednesday 11 February 2026 02:38
+2026-02-11 02:38:12,129 - INFO - 🌍 Pays à scraper: FR, US, DE, GB, MX, BR, JP, IN, ID, KR
+2026-02-11 02:38:12,129 - INFO - 📹 Vidéos/chaîne: 50
+2026-02-11 02:38:12,129 - INFO - 👥 Chaînes/pays: 100
+2026-02-11 02:38:12,217 - INFO - ✅ SocialBlade chargé: 3497 chaînes
+2026-02-11 02:38:12,219 - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-02-11 02:38:12,230 - INFO - ✅ API YouTube initialisée
+2026-02-11 02:38:12,230 - INFO - 
+============================================================
+2026-02-11 02:38:12,231 - INFO - 🌍 DÉBUT SCRAPING COMPLET: FR
+2026-02-11 02:38:12,231 - INFO - ============================================================
+2026-02-11 02:38:12,231 - ERROR - ❌ Erreur scraping FR: unsupported operand type(s) for /: 'str' and 'int'
+2026-02-11 02:38:12,231 - INFO - 
+============================================================
+2026-02-11 02:38:12,231 - INFO - 🌍 DÉBUT SCRAPING COMPLET: US
+2026-02-11 02:38:12,231 - INFO - ============================================================
+2026-02-11 02:38:12,243 - INFO - 📊 US: 0 chaînes sélectionnées
+2026-02-11 02:38:12,243 - WARNING - ⚠️ Aucune chaîne trouvée pour US
+2026-02-11 02:38:12,243 - WARNING - ⚠️ Aucune donnée pour US
+2026-02-11 02:38:12,243 - INFO - ⏱️  Temps US: 0.0s
+2026-02-11 02:38:12,243 - INFO - ⏸️  Pause de 30s avant prochain pays...
+2026-02-11 02:38:42,243 - INFO - 
+============================================================
+2026-02-11 02:38:42,244 - INFO - 🌍 DÉBUT SCRAPING COMPLET: DE
+2026-02-11 02:38:42,244 - INFO - ============================================================
+2026-02-11 02:38:42,257 - INFO - 📊 DE: 0 chaînes sélectionnées
+2026-02-11 02:38:42,257 - WARNING - ⚠️ Aucune chaîne trouvée pour DE
+2026-02-11 02:38:42,257 - WARNING - ⚠️ Aucune donnée pour DE
+2026-02-11 02:38:42,257 - INFO - ⏱️  Temps DE: 0.0s
+2026-02-11 02:38:42,257 - INFO - ⏸️  Pause de 30s avant prochain pays...
+2026-02-11 02:39:12,257 - INFO - 
+============================================================
+2026-02-11 02:39:12,258 - INFO - 🌍 DÉBUT SCRAPING COMPLET: GB
+2026-02-11 02:39:12,258 - INFO - ============================================================
+2026-02-11 02:39:12,270 - INFO - 📊 GB: 0 chaînes sélectionnées
+2026-02-11 02:39:12,270 - WARNING - ⚠️ Aucune chaîne trouvée pour GB
+2026-02-11 02:39:12,270 - WARNING - ⚠️ Aucune donnée pour GB
+2026-02-11 02:39:12,270 - INFO - ⏱️  Temps GB: 0.0s
+2026-02-11 02:39:12,270 - INFO - ⏸️  Pause de 30s avant prochain pays...
+2026-02-11 02:39:19,423 - INFO - 🚀 DÉMARRAGE DU SCRAPING COMPLET
+2026-02-11 02:39:19,423 - INFO - 📅 Wednesday 11 February 2026 02:39
+2026-02-11 02:39:19,423 - INFO - 🌍 Pays à scraper: FR, US, DE, GB, MX, BR, JP, IN, ID, KR
+2026-02-11 02:39:19,423 - INFO - 📹 Vidéos/chaîne: 50
+2026-02-11 02:39:19,423 - INFO - 👥 Chaînes/pays: 100
+2026-02-11 02:39:19,497 - INFO - ✅ SocialBlade chargé: 3497 chaînes
+2026-02-11 02:39:19,499 - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-02-11 02:39:19,508 - INFO - ✅ API YouTube initialisée
+2026-02-11 02:39:19,508 - INFO - 
+============================================================
+2026-02-11 02:39:19,509 - INFO - 🌍 DÉBUT SCRAPING COMPLET: FR
+2026-02-11 02:39:19,509 - INFO - ============================================================
+2026-02-11 02:39:19,509 - ERROR - ❌ Erreur scraping FR: unsupported operand type(s) for /: 'str' and 'int'
+2026-02-11 02:39:19,509 - INFO - 
+============================================================
+2026-02-11 02:39:19,509 - INFO - 🌍 DÉBUT SCRAPING COMPLET: US
+2026-02-11 02:39:19,509 - INFO - ============================================================
+2026-02-11 02:39:19,520 - INFO - 📊 US: 0 chaînes sélectionnées
+2026-02-11 02:39:19,521 - WARNING - ⚠️ Aucune chaîne trouvée pour US
+2026-02-11 02:39:19,521 - WARNING - ⚠️ Aucune donnée pour US
+2026-02-11 02:39:19,521 - INFO - ⏱️  Temps US: 0.0s
+2026-02-11 02:39:19,521 - INFO - ⏸️  Pause de 30s avant prochain pays...
+2026-02-11 02:40:09,814 - INFO - 🚀 DÉMARRAGE DU SCRAPING COMPLET
+2026-02-11 02:40:09,814 - INFO - 📅 Wednesday 11 February 2026 02:40
+2026-02-11 02:40:09,814 - INFO - 🌍 Pays à scraper: FR, US, DE, GB, MX, BR, JP, IN, ID, KR
+2026-02-11 02:40:09,814 - INFO - 📹 Vidéos/chaîne: 50
+2026-02-11 02:40:09,814 - INFO - 👥 Chaînes/pays: 100
+2026-02-11 02:40:09,895 - INFO - ✅ SocialBlade chargé: 3497 chaînes
+2026-02-11 02:40:09,897 - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-02-11 02:40:09,911 - INFO - ✅ API YouTube initialisée
+2026-02-11 02:40:09,912 - INFO - 
+============================================================
+2026-02-11 02:40:09,912 - INFO - 🌍 DÉBUT SCRAPING COMPLET: FR
+2026-02-11 02:40:09,912 - INFO - ============================================================
+2026-02-11 02:40:09,925 - INFO - 📊 FR: 100 chaînes sélectionnées
+2026-02-11 02:40:09,926 - INFO -   [1/100] Lofi Girl
+2026-02-11 02:40:18,883 - INFO -     📹 UCSJ4gkVC6NrvII8umztf0Ow: 59 vidéos récupérées
+2026-02-11 02:40:19,684 - INFO -   [2/100] GIMS
+2026-02-11 02:40:20,201 - INFO -     📹 UCCB1Byx5yTbLpQaV-rlfmtA: 21 vidéos récupérées
+2026-02-11 02:40:21,002 - INFO -   [3/100] Mayamystic
+2026-02-11 02:40:22,728 - INFO -     📹 UCsbzkA9S4TPhkt2Kl2Rx3ig: 8 vidéos récupérées
+2026-02-11 02:40:23,529 - INFO -   [4/100] Natop Shorts
+2026-02-11 02:40:27,212 - INFO -     📹 UCPZJQKRCa8qR42yrbsZPA0A: 50 vidéos récupérées
+2026-02-11 02:40:28,012 - INFO -   [5/100] Furious Jumper
+2026-02-11 02:40:28,379 - INFO -     📹 UCLMKLU-ZuDQIsbjMvR3bbog: 22 vidéos récupérées
+2026-02-11 02:40:29,180 - INFO -   [6/100] Tuvok12
+2026-02-11 02:40:30,828 - INFO -     📹 UCeJQ-3Bs7AAN5m8HUbHG4-g: 50 vidéos récupérées
+2026-02-11 02:40:31,629 - INFO -   [7/100] Soolking Officiel
+2026-02-11 02:40:33,084 - INFO -     📹 UCz6JjQtnK9XjMwKuqlEkRxw: 50 vidéos récupérées
+2026-02-11 02:40:33,885 - INFO -   [8/100] Amixem
+2026-02-11 02:40:34,493 - INFO -     📹 UCgvqvBoSHB1ctlyyhoHrGwQ: 42 vidéos récupérées
+2026-02-11 02:40:35,294 - INFO -   [9/100] SYMPA
+2026-02-11 02:40:35,536 - INFO -     📹 UCt6IQpsggvn6zmalhPglSEA: 18 vidéos récupérées
+2026-02-11 02:40:36,337 - INFO -   [10/100] Kidi Fun
+2026-02-11 02:40:36,692 - INFO -     📹 UCKG_7KqdGT4YceIh-lCfNUA: 9 vidéos récupérées
+2026-02-11 02:40:37,493 - INFO -     ⏸️  Pause de 5s...
+2026-02-11 02:40:42,494 - INFO -   [11/100] Bridon Production LLC (Seany T
+2026-02-11 02:40:45,116 - INFO -     📹 UCpCLsVt-9LhvDKvEzE7Kw7A: 50 vidéos récupérées
+2026-02-11 02:40:45,916 - INFO -   [12/100] Sarah Lezito
+2026-02-11 02:40:46,485 - INFO -     📹 UCvlBxzsiVjykUcKW9OxN8kg: 10 vidéos récupérées
+2026-02-11 02:40:47,286 - INFO -   [13/100] FastGoodCuisine
+2026-02-11 02:40:52,761 - INFO -     📹 UCKq9JxyISqBHDd-fXfV3QtQ: 61 vidéos récupérées
+2026-02-11 02:40:53,561 - INFO -   [14/100] Unchained_Off
+2026-02-11 02:40:53,837 - INFO -     📹 UCiFyJ_EBmF2XJuR9buWE_3A: 16 vidéos récupérées
+2026-02-11 02:40:54,637 - INFO -   [15/100] Dr Nozman
+2026-02-11 02:40:55,190 - INFO -     📹 UCWnfDPdZw6A23UtuBpYBbAg: 50 vidéos récupérées
+2026-02-11 02:40:55,990 - INFO -   [16/100] L'Algerino
+2026-02-11 02:40:57,670 - INFO -     📹 UCp8Lmjx1i93YVokA4fNAs1g: 50 vidéos récupérées
+2026-02-11 02:40:58,471 - INFO -   [17/100] أسرار الجمال الطبيعي
+2026-02-11 02:40:59,105 - INFO -     📹 UChq9L7GcpwWIIe2MMxzvi9g: 50 vidéos récupérées
+2026-02-11 02:40:59,906 - INFO -   [18/100] Rémi GAILLARD
+2026-02-11 02:41:01,606 - INFO -     📹 UCmPSwsooZq8an7xOLQQhAdw: 50 vidéos récupérées
+2026-02-11 02:41:02,407 - INFO -   [19/100] Bigorneaux & Coquillages
+2026-02-11 02:41:02,908 - INFO -     📹 UCWMYFDuCcvkmPiOf1RP_IKQ: 50 vidéos récupérées
+2026-02-11 02:41:03,708 - INFO -   [20/100] BRICO SYMPA
+2026-02-11 02:41:04,054 - INFO -     📹 UC9TJezP2M1ADmUYVl8hrQ2A: 5 vidéos récupérées
+2026-02-11 02:41:04,854 - INFO -     ⏸️  Pause de 5s...
+2026-02-11 02:41:09,854 - INFO -   [21/100] Aya Nakamura
+2026-02-11 02:41:11,516 - INFO -     📹 UC-69vhXlCa3XHbF8JHCQHfg: 49 vidéos récupérées
+2026-02-11 02:41:12,316 - INFO -   [22/100] Mastu
+2026-02-11 02:41:12,827 - INFO -     📹 UCAhaFPP6v3WCfK5Tjao0B7A: 50 vidéos récupérées
+2026-02-11 02:41:13,628 - INFO -   [23/100] dimerci tv
+2026-02-11 02:41:14,009 - INFO -     📹 UCXFrzOlPpbOZOd1KClSWlQw: 2 vidéos récupérées
+2026-02-11 02:41:14,810 - INFO -   [24/100] MichouOff
+2026-02-11 02:41:16,212 - INFO -     📹 UCOdKaYgvLlPuinUJ1z5Gm2g: 50 vidéos récupérées
+2026-02-11 02:41:17,013 - INFO -   [25/100] DADJU
+2026-02-11 02:41:17,546 - INFO -     📹 UC8HMvOLE0etpO_eVjJ98bHA: 22 vidéos récupérées
+2026-02-11 02:41:18,347 - INFO -   [26/100] Jojol
+2026-02-11 02:41:18,761 - INFO -     📹 UCJy0lX8ThZ7lCtst7JnegWQ: 10 vidéos récupérées
+2026-02-11 02:41:19,562 - INFO -   [27/100] GMK
+2026-02-11 02:41:20,038 - INFO -     📹 UCWPOLkftHreB1p8ospsiApw: 50 vidéos récupérées
+2026-02-11 02:41:20,838 - INFO -   [28/100] YoTips
+2026-02-11 02:41:22,266 - INFO -     📹 UCIQgeXCqqK8piwOvK7tDg0w: 50 vidéos récupérées
+2026-02-11 02:41:23,066 - INFO -   [29/100] Mister V
+2026-02-11 02:41:23,657 - INFO -     📹 UC8Q0SLrZLiTj5s4qc9aad-w: 42 vidéos récupérées
+2026-02-11 02:41:24,458 - INFO -   [30/100] SQUEEZIE GAMING
+2026-02-11 02:41:24,885 - INFO -     📹 UCY-_QmcW09PHAImgVnKxU2g: 23 vidéos récupérées
+2026-02-11 02:41:25,686 - INFO -     ⏸️  Pause de 5s...
+2026-02-11 02:41:30,686 - INFO -   [31/100] Black M
+2026-02-11 02:41:33,136 - INFO -     📹 UCa_m88y-YP42wOdoYaIk6og: 54 vidéos récupérées
+2026-02-11 02:41:33,937 - INFO -   [32/100] DORETDEPLATINE
+2026-02-11 02:41:36,699 - INFO -     📹 UC-GI5LST5T3Gw93yZxjdFaw: 59 vidéos récupérées
+2026-02-11 02:41:37,499 - INFO -   [33/100] Vilebrequin
+2026-02-11 02:41:37,910 - INFO -     📹 UCC9mlCpyisiIpp9YA9xV-QA: 25 vidéos récupérées
+2026-02-11 02:41:38,711 - INFO -   [34/100] Jamy - Epicurieux
+2026-02-11 02:41:39,221 - INFO -     📹 UCG9G2dyRv04FDSH1FSYuLBg: 50 vidéos récupérées
+2026-02-11 02:41:40,022 - INFO -   [35/100] Christian Dior
+2026-02-11 02:41:40,347 - INFO -     📹 UC6xD-jKli-_qIYXDTsNv4dw: 20 vidéos récupérées
+2026-02-11 02:41:41,147 - INFO -   [36/100] Kevin Tran 陈科伟
+2026-02-11 02:41:46,562 - INFO -     📹 UCTt2AnK--mnRmICnf-CCcrw: 50 vidéos récupérées
+2026-02-11 02:41:47,363 - INFO -   [37/100] GOTAGA
+2026-02-11 02:41:47,826 - INFO -     📹 UCCFqUJYKT97UerMmb6DM0bw: 12 vidéos récupérées
+2026-02-11 02:41:48,627 - INFO -   [38/100] Like Nastya FRA
+2026-02-11 02:41:49,359 - INFO -     📹 UC7TEDWyFvKcLHgVLA9TBOlw: 50 vidéos récupérées
+2026-02-11 02:41:50,160 - INFO -   [39/100] IbraPlus
+2026-02-11 02:41:51,482 - INFO -     📹 UCnuj9DcB_AQewTgTml89t7A: 50 vidéos récupérées
+2026-02-11 02:41:52,283 - INFO -   [40/100] Léo - TechMaker
+2026-02-11 02:41:53,779 - INFO -     📹 UCRhyS_ylPQ5GWBl1lK92ftA: 50 vidéos récupérées
+2026-02-11 02:41:54,579 - INFO -     ⏸️  Pause de 5s...
+2026-02-11 02:41:59,580 - INFO -   [41/100] SkyrockFM
+2026-02-11 02:41:59,946 - INFO -     📹 UC5BYACI8gIm3wDlVnhKFG5A: 25 vidéos récupérées
+2026-02-11 02:42:00,746 - INFO -   [42/100] Anas
+2026-02-11 02:42:02,041 - INFO -     📹 UCP8A8blIPLuL2kSSrhKJIhg: 51 vidéos récupérées
+2026-02-11 02:42:02,842 - INFO -   [43/100] SAM le SLICK SLIME
+2026-02-11 02:42:03,257 - INFO -     📹 UC7mEf-ZbAc7at0QUoI-DiMQ: 11 vidéos récupérées
+2026-02-11 02:42:04,058 - INFO -   [44/100] Kamilla Family
+2026-02-11 02:42:04,221 - WARNING - Encountered 403 Forbidden with reason "quotaExceeded"
+2026-02-11 02:42:04,221 - ERROR -     ❌ QUOTA DÉPASSÉ pour UCi8rQN3vpij40Z4qjlpr5gA
+2026-02-11 02:42:04,221 - ERROR -     🚨 QUOTA API DÉPASSÉ - Arrêt du scraping FR
+2026-02-11 02:42:04,221 - INFO - ✅ FR TERMINÉ: 43/100 chaînes
+2026-02-11 02:42:04,222 - INFO -    📹 1542 vidéos | ⏱️  114.3s
+2026-02-11 02:42:04,222 - WARNING - ⚠️  Scraping FR interrompu (quota)
+2026-02-11 02:42:04,246 - INFO - 💾 Données sauvegardées: data/channels/FR_channels.json (43 chaînes)
+2026-02-11 02:42:04,246 - INFO - ⏱️  Temps FR: 114.3s
+2026-02-11 02:42:04,246 - INFO - ⏸️  Pause de 30s avant prochain pays...
+2026-02-11 02:42:34,246 - INFO - 
+============================================================
+2026-02-11 02:42:34,246 - INFO - 🌍 DÉBUT SCRAPING COMPLET: US
+2026-02-11 02:42:34,247 - INFO - ============================================================
+2026-02-11 02:42:34,259 - INFO - 📊 US: 0 chaînes sélectionnées
+2026-02-11 02:42:34,260 - WARNING - ⚠️ Aucune chaîne trouvée pour US
+2026-02-11 02:42:34,261 - WARNING - ⚠️ Aucune donnée pour US
+2026-02-11 02:42:34,261 - INFO - ⏱️  Temps US: 0.0s
+2026-02-11 02:42:34,261 - INFO - ⏸️  Pause de 30s avant prochain pays...
+2026-02-11 02:43:04,261 - INFO - 
+============================================================
+2026-02-11 02:43:04,261 - INFO - 🌍 DÉBUT SCRAPING COMPLET: DE
+2026-02-11 02:43:04,262 - INFO - ============================================================
+2026-02-11 02:43:04,276 - INFO - 📊 DE: 0 chaînes sélectionnées
+2026-02-11 02:43:04,277 - WARNING - ⚠️ Aucune chaîne trouvée pour DE
+2026-02-11 02:43:04,277 - WARNING - ⚠️ Aucune donnée pour DE
+2026-02-11 02:43:04,277 - INFO - ⏱️  Temps DE: 0.0s
+2026-02-11 02:43:04,277 - INFO - ⏸️  Pause de 30s avant prochain pays...
+2026-02-11 02:43:34,277 - INFO - 
+============================================================
+2026-02-11 02:43:34,277 - INFO - 🌍 DÉBUT SCRAPING COMPLET: GB
+2026-02-11 02:43:34,277 - INFO - ============================================================
+2026-02-11 02:43:34,291 - INFO - 📊 GB: 0 chaînes sélectionnées
+2026-02-11 02:43:34,291 - WARNING - ⚠️ Aucune chaîne trouvée pour GB
+2026-02-11 02:43:34,292 - WARNING - ⚠️ Aucune donnée pour GB
+2026-02-11 02:43:34,292 - INFO - ⏱️  Temps GB: 0.0s
+2026-02-11 02:43:34,292 - INFO - ⏸️  Pause de 30s avant prochain pays...
+2026-02-11 02:44:04,292 - INFO - 
+============================================================
+2026-02-11 02:44:04,292 - INFO - 🌍 DÉBUT SCRAPING COMPLET: MX
+2026-02-11 02:44:04,292 - INFO - ============================================================
+2026-02-11 02:44:04,310 - INFO - 📊 MX: 0 chaînes sélectionnées
+2026-02-11 02:44:04,311 - WARNING - ⚠️ Aucune chaîne trouvée pour MX
+2026-02-11 02:44:04,311 - WARNING - ⚠️ Aucune donnée pour MX
+2026-02-11 02:44:04,311 - INFO - ⏱️  Temps MX: 0.0s
+2026-02-11 02:44:04,311 - INFO - ⏸️  Pause de 30s avant prochain pays...
+2026-02-11 02:44:34,311 - INFO - 
+============================================================
+2026-02-11 02:44:34,312 - INFO - 🌍 DÉBUT SCRAPING COMPLET: BR
+2026-02-11 02:44:34,312 - INFO - ============================================================
+2026-02-11 02:44:34,329 - INFO - 📊 BR: 0 chaînes sélectionnées
+2026-02-11 02:44:34,329 - WARNING - ⚠️ Aucune chaîne trouvée pour BR
+2026-02-11 02:44:34,329 - WARNING - ⚠️ Aucune donnée pour BR
+2026-02-11 02:44:34,329 - INFO - ⏱️  Temps BR: 0.0s
+2026-02-11 02:44:34,329 - INFO - ⏸️  Pause de 30s avant prochain pays...
+2026-02-11 02:45:04,330 - INFO - 
+============================================================
+2026-02-11 02:45:04,330 - INFO - 🌍 DÉBUT SCRAPING COMPLET: JP
+2026-02-11 02:45:04,330 - INFO - ============================================================
+2026-02-11 02:45:04,348 - INFO - 📊 JP: 0 chaînes sélectionnées
+2026-02-11 02:45:04,348 - WARNING - ⚠️ Aucune chaîne trouvée pour JP
+2026-02-11 02:45:04,348 - WARNING - ⚠️ Aucune donnée pour JP
+2026-02-11 02:45:04,349 - INFO - ⏱️  Temps JP: 0.0s
+2026-02-11 02:45:04,349 - INFO - ⏸️  Pause de 30s avant prochain pays...
+2026-02-11 02:45:34,349 - INFO - 
+============================================================
+2026-02-11 02:45:34,349 - INFO - 🌍 DÉBUT SCRAPING COMPLET: IN
+2026-02-11 02:45:34,350 - INFO - ============================================================
+2026-02-11 02:45:34,367 - INFO - 📊 IN: 0 chaînes sélectionnées
+2026-02-11 02:45:34,368 - WARNING - ⚠️ Aucune chaîne trouvée pour IN
+2026-02-11 02:45:34,368 - WARNING - ⚠️ Aucune donnée pour IN
+2026-02-11 02:45:34,368 - INFO - ⏱️  Temps IN: 0.0s
+2026-02-11 02:45:34,368 - INFO - ⏸️  Pause de 30s avant prochain pays...
+2026-02-11 02:46:04,368 - INFO - 
+============================================================
+2026-02-11 02:46:04,369 - INFO - 🌍 DÉBUT SCRAPING COMPLET: ID
+2026-02-11 02:46:04,369 - INFO - ============================================================
+2026-02-11 02:46:04,381 - INFO - 📊 ID: 0 chaînes sélectionnées
+2026-02-11 02:46:04,382 - WARNING - ⚠️ Aucune chaîne trouvée pour ID
+2026-02-11 02:46:04,382 - WARNING - ⚠️ Aucune donnée pour ID
+2026-02-11 02:46:04,382 - INFO - ⏱️  Temps ID: 0.0s
+2026-02-11 02:46:04,382 - INFO - ⏸️  Pause de 30s avant prochain pays...
+2026-02-11 02:46:34,382 - INFO - 
+============================================================
+2026-02-11 02:46:34,382 - INFO - 🌍 DÉBUT SCRAPING COMPLET: KR
+2026-02-11 02:46:34,383 - INFO - ============================================================
+2026-02-11 02:46:34,400 - INFO - 📊 KR: 0 chaînes sélectionnées
+2026-02-11 02:46:34,400 - WARNING - ⚠️ Aucune chaîne trouvée pour KR
+2026-02-11 02:46:34,400 - WARNING - ⚠️ Aucune donnée pour KR
+2026-02-11 02:46:34,400 - INFO - ⏱️  Temps KR: 0.0s
+2026-02-11 02:46:34,400 - INFO - 
+============================================================
+2026-02-11 02:46:34,400 - INFO - 📦 FUSION DE TOUTES LES DONNÉES
+2026-02-11 02:46:34,400 - INFO - ============================================================
+2026-02-11 02:46:34,417 - INFO -   ✅ FR: 43 chaînes
+2026-02-11 02:46:34,417 - WARNING -   ⚠️  Fichier manquant: data/channels/US_channels.json
+2026-02-11 02:46:34,417 - WARNING -   ⚠️  Fichier manquant: data/channels/DE_channels.json
+2026-02-11 02:46:34,417 - WARNING -   ⚠️  Fichier manquant: data/channels/GB_channels.json
+2026-02-11 02:46:34,418 - WARNING -   ⚠️  Fichier manquant: data/channels/MX_channels.json
+2026-02-11 02:46:34,418 - WARNING -   ⚠️  Fichier manquant: data/channels/BR_channels.json
+2026-02-11 02:46:34,418 - WARNING -   ⚠️  Fichier manquant: data/channels/JP_channels.json
+2026-02-11 02:46:34,418 - WARNING -   ⚠️  Fichier manquant: data/channels/IN_channels.json
+2026-02-11 02:46:34,418 - WARNING -   ⚠️  Fichier manquant: data/channels/ID_channels.json
+2026-02-11 02:46:34,418 - WARNING -   ⚠️  Fichier manquant: data/channels/KR_channels.json
+2026-02-11 02:46:34,445 - INFO - 
+🎉 DB PRINCIPALE CRÉÉE: data/channels_db.json
+2026-02-11 02:46:34,445 - INFO - 📊 Statistiques finales:
+2026-02-11 02:46:34,445 - INFO -    • Chaînes totales: 43
+2026-02-11 02:46:34,445 - INFO -    • Vidéos totales: 1542
+2026-02-11 02:46:34,445 - INFO -    • Pays couverts: 1
+2026-02-11 02:46:34,446 - INFO - 
+============================================================
+2026-02-11 02:46:34,446 - INFO - 🎉 SCRAPING COMPLET TERMINÉ !
+2026-02-11 02:46:34,446 - INFO - ============================================================
+2026-02-11 02:46:34,446 - INFO - ⏱️  Temps total: 0h 6m 24s
+2026-02-11 02:46:34,446 - INFO - 🌍 Pays scrappés: 1/10
+2026-02-11 02:46:34,446 - INFO - 💾 Données dans: data/channels_db.json
+2026-02-11 02:46:34,447 - INFO - ============================================================
+2026-04-30 05:09:23,524 - INFO - 🚀 DÉMARRAGE DU SCRAPING COMPLET
+2026-04-30 05:09:23,525 - INFO - 📅 Thursday 30 April 2026 05:09
+2026-04-30 05:09:23,525 - INFO - 🌍 Pays à scraper: FR, US, DE, GB, MX, BR, JP, IN, ID, KR
+2026-04-30 05:09:23,525 - INFO - 📹 Vidéos/chaîne: 10
+2026-04-30 05:09:23,525 - INFO - 👥 Chaînes/pays: 30
+2026-04-30 05:09:23,600 - INFO - ✅ SocialBlade chargé: 3497 chaînes
+2026-04-30 05:09:23,602 - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-04-30 05:09:23,608 - INFO - ✅ API YouTube initialisée
+2026-04-30 05:09:23,608 - INFO - 
+============================================================
+2026-04-30 05:09:23,608 - INFO - 🌍 DÉBUT SCRAPING COMPLET: FR
+2026-04-30 05:09:23,608 - INFO - ============================================================
+2026-04-30 05:09:23,620 - INFO - 📊 FR: 30 chaînes sélectionnées
+2026-04-30 05:09:23,620 - INFO -   [1/30] Lofi Girl
+2026-04-30 05:09:25,154 - INFO -     📹 UCSJ4gkVC6NrvII8umztf0Ow: 10 vidéos récupérées
+2026-04-30 05:09:27,154 - INFO -   [2/30] GIMS
+2026-04-30 05:09:29,398 - INFO -     📹 UCCB1Byx5yTbLpQaV-rlfmtA: 10 vidéos récupérées
+2026-04-30 05:09:31,399 - INFO -   [3/30] Mayamystic
+2026-04-30 05:09:31,791 - INFO -     📹 UCsbzkA9S4TPhkt2Kl2Rx3ig: 10 vidéos récupérées
+2026-04-30 05:09:33,792 - INFO -   [4/30] Natop Shorts
+2026-04-30 05:09:34,234 - INFO -     📹 UCPZJQKRCa8qR42yrbsZPA0A: 10 vidéos récupérées
+2026-04-30 05:09:36,234 - INFO -   [5/30] Furious Jumper
+2026-04-30 05:09:38,479 - INFO -     📹 UCLMKLU-ZuDQIsbjMvR3bbog: 1 vidéos récupérées
+2026-04-30 05:09:40,480 - INFO -   [6/30] Tuvok12
+2026-04-30 05:09:41,792 - INFO -     📹 UCeJQ-3Bs7AAN5m8HUbHG4-g: 10 vidéos récupérées
+2026-04-30 05:09:43,793 - INFO -   [7/30] Soolking Officiel

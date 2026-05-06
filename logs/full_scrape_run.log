@@ -1,0 +1,2 @@
+2026-02-11 00:56:14,356 - ERROR - ❌ YOUTUBE_API_KEY non défini dans .env
+2026-02-11 00:56:14,356 - ERROR - 💡 Ajoute: echo 'YOUTUBE_API_KEY=ta_cle' >> .env
